@@ -32,6 +32,23 @@ sudo snap install code --classic
 
 Snap을 사용할 수 없는 배포판은 이 명령을 실행하지 말고, [Microsoft의 Linux 설치 안내](https://code.visualstudio.com/docs/setup/linux)에서 Debian/Ubuntu, Fedora/RPM 등 **해당 배포판에 맞는 방법**을 이용한다.
 
+## Git 설치
+
+macOS(Homebrew):
+
+```bash
+brew install git
+```
+
+Ubuntu/Debian Linux:
+
+```bash
+sudo apt update
+sudo apt install -y git
+```
+
+Git이 이미 설치되어 있으면 다시 설치하지 않아도 된다. 다른 Linux 배포판은 해당 패키지 관리자를 사용한다.
+
 ## 3. Python·Jupyter 확장 설치
 
 VS Code Extensions 메뉴에서 설치해도 되고, 아래 명령어를 차례대로 실행해도 된다.
@@ -60,6 +77,7 @@ uv add --dev ipykernel
 ```bash
 uv --version
 code --version
+git --version
 cd ~/python-study
 uv run python --version
 code .

@@ -1,4 +1,4 @@
-# 이번 주 실습: uv + AI 에이전트로 Python 프로그램 만들기
+# 이번 주 실습: uv + Git + AI 에이전트로 Python 프로그램 만들기
 
 **설명은 나중에!** 아래 순서대로 따라 하면 개발환경을 준비하고 AI 에이전트와 함께 첫 프로그램을 만들 수 있다.
 
@@ -6,12 +6,13 @@
 
 ## 1. 먼저 무조건 따라 하기 (Windows 11)
 
-### ① uv와 VS Code 설치
+### ① uv·Git·VS Code 설치
 
 PowerShell을 열고 **한 줄씩 실행**한다.
 
 ```powershell
 winget install --id astral-sh.uv -e
+winget install --id Git.Git -e
 winget install --id Microsoft.VisualStudioCode -e
 ```
 
@@ -64,7 +65,20 @@ uv run python shopping.py
 
 **성공 기준:** 우유 2,000원 + 빵 7,500원 + 라면 4,000원 = **총 13,500원**이 출력된다.
 
-### ⑥ Notebook도 한 번 실행하기
+### ⑥ Git으로 첫 버전 저장하기
+
+Git은 **코드 변경 이력을 기록**하는 도구다. VS Code 터미널에서 다음을 실행한다. 아직 GitHub에 업로드하는 단계는 아니다.
+
+```powershell
+git status
+git add shopping.py
+git commit -m "Add shopping calculator"
+git log -1 --oneline
+```
+
+마지막에 방금 만든 커밋이 보이면 성공이다. 사용자 이름·이메일 설정 메시지가 나오거나 Git 저장소가 아니라는 오류가 나면 [Git 문제 해결](10-git.md)을 참고한다.
+
+### ⑦ Notebook도 한 번 실행하기
 
 VS Code에서 `Ctrl+Shift+P` → `Create: New Jupyter Notebook` → **Select Kernel → Python Environments → 프로젝트의 `.venv`**를 선택한다. 첫 셀에 입력하고 `Shift+Enter`로 실행한다.
 
@@ -96,6 +110,7 @@ print("Hello, Python!")
 
 | 습관 | AI에게 요청할 내용 |
 |---|---|
+| **Git으로 변경 확인하기** | 변경 후 `git diff`로 무엇이 바뀌었는지 살펴보고, 확인한 변경만 커밋한다. |
 | **테스트하기** | "기본 합계 13,500원과 할인 후 12,150원이 맞는지 자동 테스트를 작성하고 실행해 줘." |
 | **작게 수정하기** | "이번에는 출력 형식만 보기 좋게 바꿔 줘. 계산 방식은 바꾸지 마." |
 | **이해하고 검토하기** | "변경한 줄과 변경 이유를 초보자 눈높이로 설명해 줘." |
@@ -111,6 +126,6 @@ print("Hello, Python!")
 - [Python·가상환경](01-install.md) / [uv 패키지 관리](02-packages.md) / [프로젝트 관리](03-projects.md)
 - [설치 오류 해결](04-troubleshooting.md) / [macOS·Linux](05-macos-linux.md)
 - [VS Code·Notebook 자세히](07-vscode.md) / [VS Code 단축키](08-shortcuts.md)
-- [기존 Python·Anaconda 사용 시 참고](06-advanced.md)
+- [Git 기본 사용·초기 설정](10-git.md) / [기존 Python·Anaconda 사용 시 참고](06-advanced.md)
 
 **참고:** Codex 확장이 열리지 않거나 로그인할 수 없다면 [공식 Codex IDE 안내](https://developers.openai.com/codex/ide)를 확인하고 강사에게 알려 준다. AI 서비스 사용 가능 여부는 계정과 이용 환경에 따라 다를 수 있다.
