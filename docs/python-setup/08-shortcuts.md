@@ -83,7 +83,7 @@
 
 ## 4. 3분 실습 — 필수 단축키 익히기
 
-[Quick Tour](README.md#7-첫-notebook-만들고-실행하기)에서 만든 `hello.ipynb`를 VS Code에서 열고 따라 해 보자.
+[Quick Tour](README.md#1-먼저-무조건-따라-하기-windows-11)에서 만든 `hello.ipynb`를 VS Code에서 열고 따라 해 보자.
 
 1. **명령 찾기:** `Ctrl+Shift+P`로 명령 팔레트를 연 다음 `Esc`로 닫는다.
 2. **파일 찾기:** `Ctrl+P`를 누르고 `hello.ipynb`를 입력해 현재 파일을 찾는다.

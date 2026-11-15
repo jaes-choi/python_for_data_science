@@ -46,7 +46,7 @@ code --install-extension ms-toolsai.jupyter
 
 ## 3. uv 프로젝트 열기
 
-아직 실습을 시작하지 않았다면 먼저 [Quick Tour](README.md#4-python-실습-프로젝트-만들기)에서 `python-study`를 만든다. 앞에서 이미 만들었다면 **중복으로 생성하지 않는다.**
+아직 실습을 시작하지 않았다면 먼저 [Quick Tour](09-detailed-setup.md#4-python-실습-프로젝트-만들기)에서 `python-study`를 만든다. 앞에서 이미 만들었다면 **중복으로 생성하지 않는다.**
 
 `python-study` 폴더에서 실행한다. VS Code에서 **파일 → 폴더 열기** 메뉴로 직접 열어도 같은 결과다.
 
@@ -68,7 +68,7 @@ VS Code Jupyter 확장은 코드 셀을 실행하기 위해 Python 환경에 `ip
 uv add --dev ipykernel
 ```
 
-[Quick Tour](README.md#5-notebook-실행에-필요한-커널-설치)에서 설치했다면 다시 실행하지 않는다. `uv add --dev`는 개발용 패키지를 프로젝트 설정에 기록한다.
+[Quick Tour](09-detailed-setup.md#5-notebook-실행에-필요한-커널-설치)에서 설치했다면 다시 실행하지 않는다. `uv add --dev`는 개발용 패키지를 프로젝트 설정에 기록한다.
 
 ## 5. Notebook 만들기·커널 선택·셀 실행
 

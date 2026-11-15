@@ -65,7 +65,7 @@ uv run python --version
 code .
 ```
 
-VS Code에서 `hello.ipynb` 파일을 만들고 **Select Kernel → Python Environments → `.venv/bin/python`**을 선택한다. 이후 셀 실행은 [Quick Tour의 Notebook 실습](README.md#7-첫-notebook-만들고-실행하기)을 따른다.
+VS Code에서 `hello.ipynb` 파일을 만들고 **Select Kernel → Python Environments → `.venv/bin/python`**을 선택한다. 이후 셀 실행은 [Quick Tour의 Notebook 실습](09-detailed-setup.md#7-첫-notebook-만들고-실행하기)을 따른다.
 
 공식 자료: [uv 설치](https://docs.astral.sh/uv/getting-started/installation/) · [VS Code macOS](https://code.visualstudio.com/docs/setup/mac) · [VS Code Linux](https://code.visualstudio.com/docs/setup/linux) · [Homebrew VS Code](https://formulae.brew.sh/cask/visual-studio-code)
 
